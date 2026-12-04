@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>clip_092</name>
+      <size>50</size>
+      <mode>interpolation</mode>
+      <original_size>
+        <width>1280</width>
+        <height>720</height>
+      </original_size>
+    </task>
+  </meta>
+  <track id="0" label="traffic_light" source="yolov8s-worldv2">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="699.96" ytl="442.36" xbr="728.90" ybr="485.53" z_order="0" />
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="527.72" ytl="459.99" xbr="542.70" ybr="475.52" z_order="0" />
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="165.92" ytl="401.19" xbr="219.39" ybr="462.13" z_order="0" />
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="459.86" ytl="409.14" xbr="489.13" ybr="427.21" z_order="0" />
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="459.26" ytl="408.68" xbr="488.14" ybr="426.18" z_order="0" />
+    <box frame="24" outside="0" occluded="0" keyframe="1" xtl="443.71" ytl="406.14" xbr="482.59" ybr="443.82" z_order="0" />
+    <box frame="25" outside="0" occluded="0" keyframe="1" xtl="437.45" ytl="397.53" xbr="477.87" ybr="436.46" z_order="0" />
+    <box frame="30" outside="0" occluded="0" keyframe="1" xtl="733.07" ytl="487.00" xbr="766.64" ybr="508.82" z_order="0" />
+    <box frame="48" outside="0" occluded="0" keyframe="1" xtl="437.62" ytl="397.86" xbr="471.94" ybr="415.52" z_order="0" />
+    <box frame="49" outside="0" occluded="0" keyframe="1" xtl="726.60" ytl="452.45" xbr="740.72" ybr="478.80" z_order="0" />
+  </track>
+  <track id="1" label="traffic_sign" source="yolov8s-worldv2">
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="515.23" ytl="449.04" xbr="534.89" ybr="468.96" z_order="0" />
+    <box frame="48" outside="0" occluded="0" keyframe="1" xtl="725.30" ytl="455.03" xbr="737.92" ybr="478.02" z_order="0" />
+    <box frame="49" outside="0" occluded="0" keyframe="1" xtl="870.62" ytl="444.63" xbr="918.09" ybr="477.04" z_order="0" />
+  </track>
+</annotations>
