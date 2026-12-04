@@ -35,5 +35,13 @@ Missed là số track chỉ có trong bản đã sửa. Số này phản ánh c�
 
 | Trạng thái | Track model | Track đã sửa | Lớp | Lý do sửa |
 |---|---|---|---|---|
-| delete | 0 | — | traffic_light | — |
-| delete | 1 | — | traffic_sign | — |
+| delete | 0 | — | traffic_light | Box pre-label của `yolov8s-worldv2` lệch/nhầm vị trí đèn không khớp thực tế trong `clip_092`, bị xóa khi review |
+| delete | 1 | — | traffic_sign | Box pre-label của `yolov8s-worldv2` không khớp biển báo hợp lệ trong `clip_092`, bị xóa khi review |
+
+## Giải thích 3 ví dụ model bỏ sót (missed)
+
+`yolov8s-worldv2` chỉ dự đoán dạng hộp (`rectangle`) cho một số đối tượng rời rạc và bỏ sót toàn bộ 12 track phần tử đường trong `clip_092` (`0% accept`, `0% edit`, `100% delete` trên 2 track model, `12 missed`):
+
+1. **`#0 drivable` (`clip_092`, `f0–f49`, 50 frame)**: Vùng mặt đường chính (`area_type=direct`) là dạng `polygon` bám biên làn/vỉa hè nên model detection hộp `yolov8s-worldv2` không sinh được; annotator phải gán thủ công đủ 50 frame.
+2. **`#4 lane` (`clip_092`, `f0–f49`, 50 frame)**: Vạch kẻ đường trắng đứt (`position=R1`, `style=dashed`, `color=white`, `kind=single`) là dạng `polyline` kèm 4 thuộc tính Road v2.0, nằm ngoài khả năng đầu ra của model pre-label.
+3. **`#8 traffic_sign` (`clip_092`, `f14–f46`, 33 frame)**: Biển báo cấm (`group=prohibitory`) xuất hiện liên tục 33 frame trong điều kiện trời âm u nhưng không được `yolov8s-worldv2` phát hiện hoặc không đạt ngưỡng tin cậy; annotator phải bổ sung mới hoàn toàn.
