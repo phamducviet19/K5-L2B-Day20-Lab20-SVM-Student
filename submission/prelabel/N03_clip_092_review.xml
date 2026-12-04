@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 08:38:59.658957+00:00</created>
-      <updated>2026-12-04 13:18:53.683637+00:00</updated>
+      <updated>2026-12-04 14:51:41.736644+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>49</stop_frame>
@@ -188,7 +188,7 @@ other</values>
       </original_size>
       <source>clip_092.mp4</source>
     </task>
-    <dumped>2026-12-04 14:40:48.070557+00:00</dumped>
+    <dumped>2026-12-04 14:53:02.062283+00:00</dumped>
   </meta>
   <track id="0" label="drivable" source="manual">
     <polygon frame="0" keyframe="1" outside="0" occluded="0" points="270.94,720.00;540.68,569.49;557.50,561.30;595.50,561.40;677.26,719.51;409.87,720.00" z_order="0">
@@ -824,298 +824,304 @@ other</values>
   </track>
   <track id="4" label="lane" source="manual">
     <polyline frame="0" keyframe="1" outside="0" occluded="0" points="694.09,715.96;597.62,558.78" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="1" keyframe="1" outside="0" occluded="0" points="694.09,715.96;605.30,565.20" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="2" keyframe="0" outside="0" occluded="0" points="694.09,715.96;605.16,565.80" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="3" keyframe="0" outside="0" occluded="0" points="694.09,715.96;605.02,566.40" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="4" keyframe="0" outside="0" occluded="0" points="694.09,715.96;604.88,567.00" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="5" keyframe="0" outside="0" occluded="0" points="694.09,715.96;604.74,567.60" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="6" keyframe="1" outside="0" occluded="0" points="694.09,715.96;604.60,568.20" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="7" keyframe="1" outside="0" occluded="0" points="694.09,715.96;601.70,568.90" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="8" keyframe="0" outside="0" occluded="0" points="689.59,716.33;601.35,571.15" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="9" keyframe="1" outside="0" occluded="0" points="685.10,716.70;601.00,573.40" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="10" keyframe="1" outside="0" occluded="0" points="685.10,716.70;601.00,573.40" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="11" keyframe="0" outside="0" occluded="0" points="681.23,717.48;600.40,576.15" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="12" keyframe="0" outside="0" occluded="0" points="677.35,718.25;599.80,578.90" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="13" keyframe="0" outside="0" occluded="0" points="673.48,719.03;599.20,581.65" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="14" keyframe="1" outside="0" occluded="0" points="669.60,719.80;598.60,584.40" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="15" keyframe="0" outside="0" occluded="0" points="666.13,719.87;597.73,584.70" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="16" keyframe="0" outside="0" occluded="0" points="662.67,719.93;596.87,585.00" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="17" keyframe="1" outside="0" occluded="0" points="659.20,720.00;596.00,585.30" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="18" keyframe="0" outside="0" occluded="0" points="659.20,720.00;597.13,587.23" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="19" keyframe="0" outside="0" occluded="0" points="659.20,720.00;598.27,589.17" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="20" keyframe="1" outside="0" occluded="0" points="659.20,720.00;599.40,591.10" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="21" keyframe="0" outside="0" occluded="0" points="663.55,720.00;599.40,591.10" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="22" keyframe="1" outside="0" occluded="0" points="667.90,720.00;599.40,591.10" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="23" keyframe="0" outside="0" occluded="0" points="670.57,720.00;599.40,591.10" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="24" keyframe="0" outside="0" occluded="0" points="673.23,720.00;599.40,591.10" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="25" keyframe="1" outside="0" occluded="0" points="675.90,720.00;599.40,591.10" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="26" keyframe="1" outside="0" occluded="0" points="682.00,718.30;610.10,605.50" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="27" keyframe="1" outside="0" occluded="0" points="682.00,718.30;613.80,605.50" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="28" keyframe="1" outside="0" occluded="0" points="687.20,718.30;616.80,607.70" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="29" keyframe="0" outside="0" occluded="0" points="691.25,719.15;616.80,607.70" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="30" keyframe="1" outside="0" occluded="0" points="695.30,720.00;616.80,607.70" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="31" keyframe="0" outside="0" occluded="0" points="695.30,720.00;619.50,612.73" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="32" keyframe="0" outside="0" occluded="0" points="695.30,720.00;622.20,617.77" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="33" keyframe="1" outside="0" occluded="0" points="695.30,720.00;624.90,622.80" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="34" keyframe="0" outside="0" occluded="0" points="695.30,720.00;629.13,626.80" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="35" keyframe="0" outside="0" occluded="0" points="695.30,720.00;633.37,630.80" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="36" keyframe="1" outside="0" occluded="0" points="695.30,720.00;637.60,634.80" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
-    <polyline frame="37" keyframe="1" outside="1" occluded="0" points="695.30,720.00;637.60,634.80" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
+    <polyline frame="37" keyframe="1" outside="0" occluded="1" points="695.30,720.00;637.60,634.80" z_order="0">
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
+    </polyline>
+    <polyline frame="38" keyframe="0" outside="0" occluded="1" points="685.20,704.65;637.60,634.80" z_order="0">
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="39" keyframe="1" outside="0" occluded="0" points="675.10,689.30;637.60,634.80" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="40" keyframe="1" outside="0" occluded="0" points="709.20,720.00;637.60,634.80" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="41" keyframe="0" outside="0" occluded="0" points="709.20,720.00;640.17,637.89" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="42" keyframe="0" outside="0" occluded="0" points="709.20,720.00;642.74,640.97" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="43" keyframe="0" outside="0" occluded="0" points="709.20,720.00;645.31,644.06" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="44" keyframe="0" outside="0" occluded="0" points="709.20,720.00;647.89,647.14" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="45" keyframe="0" outside="0" occluded="0" points="709.20,720.00;650.46,650.23" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="46" keyframe="0" outside="0" occluded="0" points="709.20,720.00;653.03,653.31" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="47" keyframe="1" outside="0" occluded="0" points="709.20,720.00;655.60,656.40" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="48" keyframe="0" outside="0" occluded="0" points="715.25,720.00;667.00,660.45" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="49" keyframe="1" outside="0" occluded="0" points="721.30,720.00;678.40,664.50" z_order="0">
-      <attribute name="position">R1</attribute>
-      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
+      <attribute name="position">R1</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
   </track>
   <track id="5" label="road_curb" source="manual">

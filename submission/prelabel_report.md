@@ -20,8 +20,8 @@ Missed là số track chỉ có trong bản đã sửa. Số này phản ánh c�
 |---|---|---|---|
 | #0 | drivable | f0–f49 | 50 |
 | #1 | drivable | f0–f49 | 50 |
+| #4 | lane | f0–f49 | 50 |
 | #5 | road_curb | f0–f49 | 50 |
-| #4 | lane | f0–f49 | 48 |
 | #6 | lane | f10–f49 | 38 |
 | #8 | traffic_sign | f14–f46 | 33 |
 | #7 | traffic_sign | f14–f43 | 30 |
