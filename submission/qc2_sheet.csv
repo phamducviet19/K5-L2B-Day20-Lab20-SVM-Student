@@ -1,0 +1,63 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+QC2-01,clip_002,0,0,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-02,clip_002,5,3,traffic_light,,,,no,"Đèn chuyển đỏ->xanh ở f3-f5 (đúng thực tế, không phải flicker)"
+QC2-03,clip_002,10,5,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-04,clip_002,15,3,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-05,clip_002,20,2,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-06,clip_002,26,1,lane,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-07,clip_002,35,2,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-08,clip_002,49,6,lane,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-09,clip_092,0,0,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-10,clip_092,9,5,road_curb,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-11,clip_092,17,2,lane,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-12,clip_092,23,7,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-13,clip_092,31,4,lane,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-14,clip_092,37,5,road_curb,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-15,clip_092,43,1,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-16,clip_092,49,11,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-17,clip_164,0,0,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-18,clip_164,5,4,road_curb,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-19,clip_164,11,11,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-20,clip_164,19,10,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-21,clip_164,26,1,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-22,clip_164,35,0,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-23,clip_164,42,13,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-24,clip_164,49,7,road_curb,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-25,clip_174,0,0,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-26,clip_174,8,1,road_curb,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-27,clip_174,18,1,road_curb,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-28,clip_174,24,6,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-29,clip_174,30,4,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-30,clip_174,35,4,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-31,clip_174,40,4,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-32,clip_174,49,2,road_curb,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-33,clip_289,0,0,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-34,clip_289,8,7,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-35,clip_289,15,14,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-36,clip_289,23,0,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-37,clip_289,29,11,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-38,clip_289,36,6,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-39,clip_289,43,2,lane,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-40,clip_289,49,13,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-41,clip_349,0,0,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-42,clip_349,7,2,drivable,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-43,clip_349,14,3,road_curb,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-44,clip_349,21,5,road_curb,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-45,clip_349,28,6,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-46,clip_349,35,8,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-47,clip_349,42,9,traffic_light,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-48,clip_349,49,15,traffic_sign,,,,no,Đạt quy chuẩn v1 sau kiểm tra trên CVAT
+QC2-49,clip_086,0,0,drivable,,,,no,Đạt R-AREA-1 (direct)
+QC2-50,clip_086,0,1,drivable,,,,no,Đạt R-AREA-1 (alternative)
+QC2-51,clip_086,5,2,lane,,,,no,Đạt R-LANE-2 (L1 solid yellow)
+QC2-52,clip_086,10,3,lane,,,,no,Đạt R-LANE-2 (R1 dashed white)
+QC2-53,clip_086,15,4,road_curb,,,,no,Đạt R-TRK-5 (biên trái)
+QC2-54,clip_086,20,5,road_curb,,,,no,Đạt R-TRK-5 (biên phải)
+QC2-55,clip_086,27,6,traffic_sign,,,,no,Đạt R-SIGN-1 (prohibitory)
+QC2-56,clip_086,27,7,traffic_sign,,,,no,Đạt R-SIGN-1 (information)
+QC2-57,clip_086,27,8,traffic_sign,,,,no,Đạt R-SIGN-1 (supplementary f27-f48 theo team-gold)
+QC2-58,clip_086,35,0,drivable,,,,no,Đạt R-AREA-1 (direct)
+QC2-59,clip_086,35,2,lane,,,,no,Đạt R-LANE-2 (bám tâm vạch)
+QC2-60,clip_086,40,5,road_curb,,,,no,Đạt R-TRK-5 (biên phải)
+QC2-61,clip_086,45,6,traffic_sign,,,,no,Đạt R-SIGN-1 (prohibitory)
+QC2-62,clip_086,48,8,traffic_sign,,,,no,Đạt R-SIGN-1 (supplementary)
