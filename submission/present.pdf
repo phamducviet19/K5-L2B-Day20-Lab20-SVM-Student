@@ -1,0 +1,199 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Length 1534 >>
+stream
+0.965 0.976 0.988 rg 0 0 960 540 re f
+0.075 0.43 0.48 rg 0 514 960 26 re f
+1.000 1.000 1.000 rg BT /F1 10 Tf 42 522 Td (DAY 20 | N03 | PRESENTATION DRAFT) Tj ET
+0.080 0.160 0.270 rg BT /F1 26 Tf 42 468 Td (DAY 20 | ROAD VIDEO LABELING) Tj ET
+0.270 0.390 0.510 rg BT /F1 14 Tf 42 440 Td (DRAFT - final QC and gold pending) Tj ET
+1 1 1 rg 34 378 892 62 re f
+0.08 0.52 0.53 rg 34 378 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 415 Td (7 clips) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 394 Td (1 overlap + 6 private; 50 frames each) Tj ET
+1 1 1 rg 34 302 892 62 re f
+0.08 0.52 0.53 rg 34 302 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 339 Td (5 labels) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 318 Td (drivable | lane | road_curb | traffic_light | traffic_sign) Tj ET
+1 1 1 rg 34 226 892 62 re f
+0.08 0.52 0.53 rg 34 226 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 263 Td (Pre-label | clip_092) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 242 Td (2/2 tracks reviewed; 0 accept, 0 edit, 2 delete; 12 missed tracks) Tj ET
+1 1 1 rg 34 150 892 62 re f
+0.08 0.52 0.53 rg 34 150 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 187 Td (Goal) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 166 Td (Measure agreement, resolve hard cases, review labels, then decide release status.) Tj ET
+0.77 0.83 0.89 RG 34 34 892 1 re S
+0.360 0.430 0.520 rg BT /F1 9 Tf 42 18 Td (Sources: submission/iaa_report.md, prelabel_report.md, cvat_export/v1, cr_form.csv. Draft status: 2026-12-07.) Tj ET
+0.360 0.430 0.520 rg BT /F1 9 Tf 916 18 Td (1/5) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 13 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 1663 >>
+stream
+0.965 0.976 0.988 rg 0 0 960 540 re f
+0.075 0.43 0.48 rg 0 514 960 26 re f
+1.000 1.000 1.000 rg BT /F1 10 Tf 42 522 Td (DAY 20 | N03 | PRESENTATION DRAFT) Tj ET
+0.080 0.160 0.270 rg BT /F1 26 Tf 42 468 Td (WORKFLOW AND ROLES) Tj ET
+0.270 0.390 0.510 rg BT /F1 14 Tf 42 440 Td (Independent rounds, then reviewer adjudication) Tj ET
+1 1 1 rg 34 378 892 62 re f
+0.08 0.52 0.53 rg 34 378 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 415 Td (Round 1) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 394 Td (3 annotators labeled overlap clip_086 independently and handled assigned private clips.) Tj ET
+1 1 1 rg 34 302 892 62 re f
+0.08 0.52 0.53 rg 34 302 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 339 Td (Rule update) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 318 Td (IAA v0 -> 4 change requests -> guideline v1 -> IAA v1. The case log contains 8 edge cases.) Tj ET
+1 1 1 rg 34 226 892 62 re f
+0.08 0.52 0.53 rg 34 226 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 263 Td (Final QA) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 242 Td (Reviewer creates team-gold, checks at least 60 labels across 7 clips, then records the decision.) Tj ET
+1 1 1 rg 34 150 892 62 re f
+0.08 0.52 0.53 rg 34 150 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 187 Td (Current state) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 166 Td (Independent v1 XMLs exist. team-gold, reviewed QC sheet, and final decision are still missing.) Tj ET
+0.77 0.83 0.89 RG 34 34 892 1 re S
+0.360 0.430 0.520 rg BT /F1 9 Tf 42 18 Td (Sources: submission/iaa_report.md, prelabel_report.md, cvat_export/v1, cr_form.csv. Draft status: 2026-12-07.) Tj ET
+0.360 0.430 0.520 rg BT /F1 9 Tf 916 18 Td (2/5) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 13 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1604 >>
+stream
+0.965 0.976 0.988 rg 0 0 960 540 re f
+0.075 0.43 0.48 rg 0 514 960 26 re f
+1.000 1.000 1.000 rg BT /F1 10 Tf 42 522 Td (DAY 20 | N03 | PRESENTATION DRAFT) Tj ET
+0.080 0.160 0.270 rg BT /F1 26 Tf 42 468 Td (AGREEMENT | OVERLAP CLIP_086) Tj ET
+0.270 0.390 0.510 rg BT /F1 14 Tf 42 440 Td (Several measures improved after rule clarification) Tj ET
+1 1 1 rg 34 378 892 62 re f
+0.08 0.52 0.53 rg 34 378 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 415 Td (Micro F1) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 394 Td (dang-viet: 0.71 -> 0.79 | dang-vu: 0.54 -> 0.77 | viet-vu: 0.62 -> 0.88) Tj ET
+1 1 1 rg 34 302 892 62 re f
+0.08 0.52 0.53 rg 34 302 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 339 Td (lane.style) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 318 Td (Krippendorff alpha: -0.447 -> 1.000; v1 95% CI [1.000, 1.000].) Tj ET
+1 1 1 rg 34 226 892 62 re f
+0.08 0.52 0.53 rg 34 226 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 263 Td (road_curb) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 242 Td (dang-viet F1 remains 0.67 in v1, with 50 false positives in the reported comparison.) Tj ET
+1 1 1 rg 34 150 892 62 re f
+0.08 0.52 0.53 rg 34 150 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 187 Td (Interpretation) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 166 Td (IAA measures annotator agreement; it does not replace team-gold comparison.) Tj ET
+0.77 0.83 0.89 RG 34 34 892 1 re S
+0.360 0.430 0.520 rg BT /F1 9 Tf 42 18 Td (Sources: submission/iaa_report.md, prelabel_report.md, cvat_export/v1, cr_form.csv. Draft status: 2026-12-07.) Tj ET
+0.360 0.430 0.520 rg BT /F1 9 Tf 916 18 Td (3/5) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 13 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1788 >>
+stream
+0.965 0.976 0.988 rg 0 0 960 540 re f
+0.075 0.43 0.48 rg 0 514 960 26 re f
+1.000 1.000 1.000 rg BT /F1 10 Tf 42 522 Td (DAY 20 | N03 | PRESENTATION DRAFT) Tj ET
+0.080 0.160 0.270 rg BT /F1 26 Tf 42 468 Td (HARD CASES AND CHANGE REQUESTS) Tj ET
+0.270 0.390 0.510 rg BT /F1 14 Tf 42 440 Td (Rule clarity helped; curb count still needs adjudication) Tj ET
+1 1 1 rg 34 378 892 62 re f
+0.08 0.52 0.53 rg 34 378 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 415 Td (lane.style | R-LANE-2) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 394 Td (v0 kappa was -0.96 for dang-viet. v1 kappa is 1.00; alpha rose from -0.447 to 1.000.) Tj ET
+1 1 1 rg 34 302 892 62 re f
+0.08 0.52 0.53 rg 34 302 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 339 Td (road_curb | R-TRK-5) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 318 Td (v1 dang-viet F1 remains 0.67; reviewer still needs to resolve one versus two visible curb tracks.) Tj ET
+1 1 1 rg 34 226 892 62 re f
+0.08 0.52 0.53 rg 34 226 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 263 Td (CR status) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 242 Td (4 requests are recorded and marked internally approved; Coach approval/response is not recorded.) Tj ET
+1 1 1 rg 34 150 892 62 re f
+0.08 0.52 0.53 rg 34 150 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 187 Td (Automated review) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 166 Td (9 v1 XMLs produced 342 candidates: 35 QCV-21, 1 QCV-22, 306 QCV-23, 0 QCV-24. Candidates require CVAT) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 152 Td (confirmation.) Tj ET
+0.77 0.83 0.89 RG 34 34 892 1 re S
+0.360 0.430 0.520 rg BT /F1 9 Tf 42 18 Td (Sources: submission/iaa_report.md, prelabel_report.md, cvat_export/v1, cr_form.csv. Draft status: 2026-12-07.) Tj ET
+0.360 0.430 0.520 rg BT /F1 9 Tf 916 18 Td (4/5) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 13 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2003 >>
+stream
+0.965 0.976 0.988 rg 0 0 960 540 re f
+0.075 0.43 0.48 rg 0 514 960 26 re f
+1.000 1.000 1.000 rg BT /F1 10 Tf 42 522 Td (DAY 20 | N03 | PRESENTATION DRAFT) Tj ET
+0.080 0.160 0.270 rg BT /F1 26 Tf 42 468 Td (FINAL DECISION | PENDING) Tj ET
+0.270 0.390 0.510 rg BT /F1 14 Tf 42 440 Td (Do not select Release, Hold, or Rework before reviewed QC and gold) Tj ET
+1 1 1 rg 34 378 892 62 re f
+0.08 0.52 0.53 rg 34 378 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 415 Td (QC reviewed) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 394 Td (0 labels are recorded in the required QC sheet.) Tj ET
+1 1 1 rg 34 302 892 62 re f
+0.08 0.52 0.53 rg 34 302 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 339 Td (Gold exports) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 318 Td (No team-gold XML is present for overlap clip_086.) Tj ET
+1 1 1 rg 34 226 892 62 re f
+0.08 0.52 0.53 rg 34 226 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 263 Td (Review queue) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 242 Td (48 candidate labels sampled across the 6 private clips; each is marked not reviewed.) Tj ET
+1 1 1 rg 34 150 892 62 re f
+0.08 0.52 0.53 rg 34 150 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 187 Td (Lesson) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 166 Td (Clear lane-style rules improved agreement. Remaining curb differences and sign cases need reviewer) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 152 Td (adjudication.) Tj ET
+1 1 1 rg 34 74 892 62 re f
+0.08 0.52 0.53 rg 34 74 4 62 re f
+0.070 0.390 0.420 rg BT /F1 13 Tf 52 111 Td (To close) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 90 Td (Confirm at least 60 labels on video across 7 clips; create team-gold; check Coach CR status; run) Tj ET
+0.100 0.170 0.250 rg BT /F1 11 Tf 52 76 Td (gold_compare.) Tj ET
+0.77 0.83 0.89 RG 34 34 892 1 re S
+0.360 0.430 0.520 rg BT /F1 9 Tf 42 18 Td (Sources: submission/iaa_report.md, prelabel_report.md, cvat_export/v1, cr_form.csv. Draft status: 2026-12-07.) Tj ET
+0.360 0.430 0.520 rg BT /F1 9 Tf 916 18 Td (5/5) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 13 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000147 00000 n 
+0000001732 00000 n 
+0000001859 00000 n 
+0000003573 00000 n 
+0000003700 00000 n 
+0000005355 00000 n 
+0000005482 00000 n 
+0000007321 00000 n 
+0000007449 00000 n 
+0000009504 00000 n 
+0000009633 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+9704
+%%EOF
